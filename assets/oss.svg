@@ -1,26 +1,27 @@
-<svg width="840" height="158" viewBox="0 0 840 158" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="180" viewBox="0 0 840 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="4" y="14" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" fill="#768096" letter-spacing="1.6">OPEN SOURCE IMPACT</text>
   
-  <rect x="0.75" y="0.75" width="411" height="156.5" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
-  <text x="24.75" y="34" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#7b8496">boykopovar / AnyPS5</text>
-  <text x="24.75" y="58" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6e8ee">AnyPS5</text>
-  <text x="24.75" y="80" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Tool for automatic PS5 executable</text>
-  <text x="24.75" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">porting to Linux and Windows.</text>
-  <g><rect x="24.75" y="108" width="126" height="24" rx="12.0" fill="#193022" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="87.75" y="124.0" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#81c995" text-anchor="middle">Core Contributor</text></g>
-  <circle cx="170.75" cy="120" r="4.5" fill="#f34b7d"/>
-  <text x="180.75" y="124" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a7b0c0">C++</text>
-  <text x="387.75" y="48" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#81c995" text-anchor="end">70+</text>
-  <text x="387.75" y="64" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#7b8496" text-anchor="end">merged PRs</text>
+  <rect x="0.75" y="26" width="411" height="152" rx="20" fill="#181c24" stroke="#2c3240" stroke-width="1.2"/>
+  <text x="24.75" y="58" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#768096">boykopovar / AnyPS5</text>
+  <text x="24.75" y="83" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6e9f0">AnyPS5</text>
+  <text x="24.75" y="104" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a6b0c2">Tool for automatic PS5 executable</text>
+  <text x="24.75" y="120" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a6b0c2">porting to Linux and Windows.</text>
+  <g><rect x="24.75" y="131" width="121" height="24" rx="12.0" fill="#182e21" stroke="#81c995" stroke-width="0.6" stroke-opacity="0.22"/><text x="85.25" y="146.85" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#81c995" text-anchor="middle">Core Contributor</text></g>
+  <circle cx="163.75" cy="143" r="4.2" fill="#f34b7d"/>
+  <text x="173.75" y="147" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a6b0c2">C++</text>
+  <text x="387.75" y="74" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#81c995" text-anchor="end">70+</text>
+  <text x="387.75" y="90" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#768096" text-anchor="end">merged PRs</text>
 
   
-  <rect x="428.25" y="0.75" width="411" height="156.5" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
-  <text x="452.25" y="34" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#7b8496">danieldaeschle / rusty-teams</text>
-  <text x="452.25" y="58" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6e8ee">rusty-teams</text>
-  <text x="452.25" y="80" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Fast, native Microsoft Teams chat</text>
-  <text x="452.25" y="96" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">client built with Rust.</text>
-  <g><rect x="452.25" y="108" width="139" height="24" rx="12.0" fill="#1d2f4d" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="521.75" y="124.0" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#a8c7fa" text-anchor="middle">Active Contributor</text></g>
-  <circle cx="611.25" cy="120" r="4.5" fill="#dea584"/>
-  <text x="621.25" y="124" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a7b0c0">Rust</text>
-  <text x="815.25" y="48" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#a8c7fa" text-anchor="end">8</text>
-  <text x="815.25" y="64" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#7b8496" text-anchor="end">merged PRs</text>
+  <rect x="428.25" y="26" width="411" height="152" rx="20" fill="#181c24" stroke="#2c3240" stroke-width="1.2"/>
+  <text x="452.25" y="58" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11" fill="#768096">danieldaeschle / rusty-teams</text>
+  <text x="452.25" y="83" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6e9f0">rusty-teams</text>
+  <text x="452.25" y="104" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a6b0c2">Fast, native Microsoft Teams chat</text>
+  <text x="452.25" y="120" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a6b0c2">client built with Rust.</text>
+  <g><rect x="452.25" y="131" width="130" height="24" rx="12.0" fill="#1b2e4d" stroke="#a8c7fa" stroke-width="0.6" stroke-opacity="0.22"/><text x="517.25" y="146.85" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500" fill="#a8c7fa" text-anchor="middle">Active Contributor</text></g>
+  <circle cx="600.25" cy="143" r="4.2" fill="#dea584"/>
+  <text x="610.25" y="147" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a6b0c2">Rust</text>
+  <text x="815.25" y="74" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#a8c7fa" text-anchor="end">8</text>
+  <text x="815.25" y="90" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#768096" text-anchor="end">merged PRs</text>
 
 </svg>
