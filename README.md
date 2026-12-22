@@ -1,20 +1,37 @@
-### Waleed Ali Tahir
+<div align="center">
 
-Systems and backend developer focused on **Rust, C++, and Go** — I like building fast, native, low-overhead software and contributing to open source.
+<a href="https://iamwaleed.web.app">
+  <img src="./assets/hero.svg" width="100%" alt="Waleed Ali Tahir — Network & Systems Engineer" />
+</a>
 
-#### Open Source
-- **[boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)** — 70+ merged PRs (C++ · PS5 executable porting tool)
-- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — 8 merged PRs (Rust · native Microsoft Teams client)
+<br />
 
-#### Selected Projects
-- **[QuickShare-Desktop](https://github.com/Zyylon/QuickShare-Desktop)** — Cross-platform Quick Share & AirDrop desktop client in Rust
-- **[NotifySync](https://github.com/Zyylon/NotifySync)** — Go microservice for email & IP alerts under a 30MB RAM budget
-- **[AegisSync](https://github.com/Zyylon/AegisSync)** — Containerized NGFW & unified threat management system
-- **[CuOnline-Lahore-Redesign](https://github.com/Zyylon/CuOnline-Lahore-Redesign)** — Privacy-first UI redesign for COMSATS University's portal
+<img src="./assets/oss.svg" width="100%" alt="Open Source Contributions — AnyPS5 & rusty-teams" />
 
-#### Stack
-`Rust` · `C++` · `Go` · `TypeScript` · `Linux` · `Docker`
+<br />
 
----
+<img src="./assets/projects.svg" width="100%" alt="Selected Projects — QuickShare-Desktop, NotifySync, AegisSync, MIS Suite, TitanServer, RetailSync" />
 
-[Website](https://iamwaleed.web.app) · [Email](mailto:wtahir999@gmail.com)
+<br />
+
+<img src="./assets/stack.svg" width="100%" alt="Technical Stack & Experience" />
+
+<br />
+
+<sub>
+  <a href="https://iamwaleed.web.app"><strong>Website</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:wtahir999@gmail.com"><strong>Email</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/boykopovar/AnyPS5"><strong>AnyPS5</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/danieldaeschle/rusty-teams"><strong>rusty-teams</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Zyylon/QuickShare-Desktop"><strong>QuickShare-Desktop</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Zyylon/NotifySync"><strong>NotifySync</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Zyylon/AegisSync"><strong>AegisSync</strong></a>
+</sub>
+
+</div>
