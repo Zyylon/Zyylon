@@ -1,47 +1,50 @@
 <svg width="840" height="232" viewBox="0 0 840 232" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <clipPath id="heroClip">
+      <rect x="0.75" y="0.75" width="838.5" height="230.5" rx="24"/>
+    </clipPath>
     <linearGradient id="heroGrad" x1="0" y1="0" x2="840" y2="232" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#141820"/>
-      <stop offset="60%" stop-color="#181d27"/>
-      <stop offset="100%" stop-color="#1b2230"/>
+      <stop offset="0%" stop-color="#141821"/>
+      <stop offset="55%" stop-color="#171c26"/>
+      <stop offset="100%" stop-color="#1a2232"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0.88" cy="0.28" r="0.45">
-      <stop offset="0%" stop-color="#a8c7fa" stop-opacity="0.20"/>
+    <radialGradient id="glow1" cx="0.87" cy="0.46" r="0.42">
+      <stop offset="0%" stop-color="#a8c7fa" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#a8c7fa" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0.72" cy="0.85" r="0.4">
+    <radialGradient id="glow2" cx="0.65" cy="0.95" r="0.38">
       <stop offset="0%" stop-color="#81c995" stop-opacity="0.12"/>
       <stop offset="100%" stop-color="#81c995" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <!-- Outer Material 3 Card -->
-  <rect x="0.75" y="0.75" width="838.5" height="230.5" rx="24" fill="url(#heroGrad)" stroke="#2d333f" stroke-width="1.5"/>
-  <rect x="0.75" y="0.75" width="838.5" height="230.5" rx="24" fill="url(#glow1)"/>
-  <rect x="0.75" y="0.75" width="838.5" height="230.5" rx="24" fill="url(#glow2)"/>
+  <g clip-path="url(#heroClip)">
+    <rect x="0.75" y="0.75" width="838.5" height="230.5" fill="url(#heroGrad)"/>
+    <rect x="0.75" y="0.75" width="838.5" height="230.5" fill="url(#glow1)"/>
+    <rect x="0.75" y="0.75" width="838.5" height="230.5" fill="url(#glow2)"/>
 
-  <!-- Subtle M3 geometric rings on right -->
-  <g opacity="0.22" stroke="#a8c7fa" fill="none">
-    <circle cx="748" cy="82" r="56" stroke-width="1.2"/>
-    <circle cx="748" cy="82" r="92" stroke-width="0.9" stroke-dasharray="4 6"/>
-    <circle cx="748" cy="82" r="128" stroke-width="0.7"/>
+    <!-- Geometric rings cleanly clipped to card bounds -->
+    <g opacity="0.22" stroke="#a8c7fa" fill="none">
+      <circle cx="740" cy="116" r="62" stroke-width="1.2"/>
+      <circle cx="740" cy="116" r="98" stroke-width="0.9" stroke-dasharray="4 6"/>
+      <circle cx="740" cy="116" r="136" stroke-width="0.7"/>
+    </g>
+
+    <!-- Monogram Badge -->
+    <rect x="700" y="76" width="80" height="80" rx="22" fill="#1b2e4d" fill-opacity="0.8" stroke="#a8c7fa" stroke-opacity="0.38" stroke-width="1.2"/>
+    <text x="740" y="125" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="27" font-weight="700" fill="#a8c7fa" text-anchor="middle">WT</text>
+
+    <!-- Content -->
+    <text x="38" y="48" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" fill="#a8c7fa" letter-spacing="1.5">ZYYLON  ·  LAHORE, PAKISTAN</text>
+    <text x="36" y="98" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#e6e9f0" letter-spacing="-0.6">Waleed Ali Tahir</text>
+    <text x="38" y="128" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#a6b0c2">Network &amp; Systems Engineer  ·  Cloud / DevOps  ·  Open Source</text>
+    <text x="38" y="150" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#768096">Network Engineer @ Nextbridge Ltd.  ·  Fast, low-overhead software in Rust, C++ &amp; Go</text>
+
+    <g><rect x="36" y="174" width="204" height="27" rx="13.5" fill="#182e21" stroke="#81c995" stroke-width="0.6" stroke-opacity="0.22"/><circle cx="48" cy="187.5" r="3.5" fill="#81c995"/><text x="59" y="191.525" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#81c995" text-anchor="start">Open Source · 78 Merged PRs</text></g>
+    <g><rect x="250" y="174" width="101" height="27" rx="13.5" fill="#1b2e4d" stroke="#a8c7fa" stroke-width="0.6" stroke-opacity="0.22"/><text x="300.5" y="191.525" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a8c7fa" text-anchor="middle">Azure AZ-104</text></g>
+    <g><rect x="361" y="174" width="104" height="27" rx="13.5" fill="#1b2e4d" stroke="#a8c7fa" stroke-width="0.6" stroke-opacity="0.22"/><text x="413.0" y="191.525" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a8c7fa" text-anchor="middle">Azure AZ-900</text></g>
+    <g><rect x="475" y="174" width="129" height="27" rx="13.5" fill="#212630" stroke="#a6b0c2" stroke-width="0.6" stroke-opacity="0.22"/><text x="539.5" y="191.525" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a6b0c2" text-anchor="middle">BS Software Eng.</text></g>
   </g>
-  <rect x="708" y="42" width="80" height="80" rx="24" fill="#1d2f4d" fill-opacity="0.7" stroke="#a8c7fa" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="748" y="92" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="28" font-weight="700" fill="#a8c7fa" text-anchor="middle">WT</text>
 
-  <!-- Eyebrow label -->
-  <text x="38" y="50" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="500" fill="#a8c7fa" letter-spacing="1.4">ZYYLON  /  LAHORE, PAKISTAN</text>
-
-  <!-- Main Heading -->
-  <text x="36" y="102" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#e6e8ee" letter-spacing="-0.6">Waleed Ali Tahir</text>
-
-  <!-- Role Subtitle -->
-  <text x="38" y="132" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#a7b0c0">Network &amp; Systems Engineer  ·  Cloud / DevOps  ·  Open Source</text>
-  <text x="38" y="154" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#7b8496">Network Engineer @ Nextbridge Ltd.  ·  Building fast, low-overhead software in Rust, C++ &amp; Go</text>
-
-  <!-- M3 Pill Chips -->
-  <g><rect x="36" y="174" width="217" height="26" rx="13.0" fill="#193022" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><circle cx="48" cy="187.0" r="3.5" fill="#81c995"/><text x="58" y="191.0" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#81c995" text-anchor="start">Open Source · 78 Merged PRs</text></g>
-  <g><rect x="263" y="174" width="103" height="26" rx="13.0" fill="#1d2f4d" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="314.5" y="191.0" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a8c7fa" text-anchor="middle">Azure AZ-104</text></g>
-  <g><rect x="376" y="174" width="103" height="26" rx="13.0" fill="#1d2f4d" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="427.5" y="191.0" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a8c7fa" text-anchor="middle">Azure AZ-900</text></g>
-  <g><rect x="489" y="174" width="131" height="26" rx="13.0" fill="#212630" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="554.5" y="191.0" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a7b0c0" text-anchor="middle">BS Software Eng.</text></g>
+  <rect x="0.75" y="0.75" width="838.5" height="230.5" rx="24" fill="none" stroke="#2c3240" stroke-width="1.4"/>
 </svg>
