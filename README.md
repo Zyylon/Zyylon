@@ -1,22 +1,12 @@
 <div align="center">
 
-<a href="https://iamwaleed.web.app">
-  <img src="./assets/hero.svg" width="100%" alt="Waleed Ali Tahir — Network & Systems Engineer" />
-</a>
-
-<br />
+<a href="https://iamwaleed.web.app"><img src="./assets/hero.svg" width="100%" alt="Waleed Ali Tahir — Network & Systems Engineer" /></a>
 
 <img src="./assets/oss.svg" width="100%" alt="Open Source Contributions — AnyPS5 & rusty-teams" />
 
-<br />
+<img src="./assets/projects.svg" width="100%" alt="Featured Projects — QuickShare-Desktop, NotifySync, AegisSync, MIS Suite, TitanServer, RetailSync" />
 
-<img src="./assets/projects.svg" width="100%" alt="Selected Projects — QuickShare-Desktop, NotifySync, AegisSync, MIS Suite, TitanServer, RetailSync" />
-
-<br />
-
-<img src="./assets/stack.svg" width="100%" alt="Technical Stack & Experience" />
-
-<br />
+<img src="./assets/stack.svg" width="100%" alt="Tech Stack & Experience" />
 
 <sub>
   <a href="https://iamwaleed.web.app"><strong>Website</strong></a>
