@@ -1,0 +1,51 @@
+<svg width="840" height="408" viewBox="0 0 840 408" fill="none" xmlns="http://www.w3.org/2000/svg">
+  
+  <rect x="0.75" y="0.75" width="411" height="126" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
+  <text x="22.75" y="35.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6e8ee">QuickShare-Desktop</text>
+  <g><rect x="278.75" y="18.75" width="109" height="23" rx="11.5" fill="#332a14" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="333.25" y="34.25" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#fdd663" text-anchor="middle">Rust · Desktop</text></g>
+  <text x="22.75" y="66.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Cross-platform Quick Share &amp; AirDrop</text>
+  <text x="22.75" y="84.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">desktop client for Ubuntu &amp; Windows.</text>
+  <circle cx="26.75" cy="106.75" r="4" fill="#dea584"/>
+  <text x="36.75" y="110.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8496">Rust</text>
+
+  <rect x="428.25" y="0.75" width="411" height="126" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
+  <text x="450.25" y="35.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6e8ee">NotifySync</text>
+  <g><rect x="706.25" y="18.75" width="109" height="23" rx="11.5" fill="#1d2f4d" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="760.75" y="34.25" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#a8c7fa" text-anchor="middle">Go · &lt;30MB RAM</text></g>
+  <text x="450.25" y="66.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Ultra-lightweight microservice for</text>
+  <text x="450.25" y="84.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">real-time email &amp; IP network alerts.</text>
+  <circle cx="454.25" cy="106.75" r="4" fill="#00add8"/>
+  <text x="464.25" y="110.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8496">Go</text>
+
+  <rect x="0.75" y="140.75" width="411" height="126" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
+  <text x="22.75" y="175.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6e8ee">AegisSync</text>
+  <g><rect x="271.75" y="158.75" width="115" height="23" rx="11.5" fill="#3a1e1d" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="329.25" y="174.25" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#f2b8b5" text-anchor="middle">Security · NGFW</text></g>
+  <text x="22.75" y="206.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Containerized next-gen firewall &amp;</text>
+  <text x="22.75" y="224.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Unified Threat Management platform.</text>
+  <circle cx="26.75" cy="246.75" r="4" fill="#f1e05a"/>
+  <text x="36.75" y="250.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8496">JavaScript</text>
+
+  <rect x="428.25" y="140.75" width="411" height="126" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
+  <text x="450.25" y="175.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6e8ee">MIS Suite</text>
+  <g><rect x="680.25" y="158.75" width="134" height="23" rx="11.5" fill="#193022" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="747.25" y="174.25" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#81c995" text-anchor="middle">Infra · Automation</text></g>
+  <text x="450.25" y="206.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Enterprise IT discovery, SSH/WinRM</text>
+  <text x="450.25" y="224.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">telemetry &amp; PXE-boot provisioning.</text>
+  <circle cx="454.25" cy="246.75" r="4" fill="#89e051"/>
+  <text x="464.25" y="250.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8496">Shell / Web</text>
+
+  <rect x="0.75" y="280.75" width="411" height="126" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
+  <text x="22.75" y="315.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6e8ee">TitanServer</text>
+  <g><rect x="278.75" y="298.75" width="109" height="23" rx="11.5" fill="#2c2440" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="333.25" y="314.25" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#d0bcff" text-anchor="middle">DevOps · Cloud</text></g>
+  <text x="22.75" y="346.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Zero-config deployment platform for</text>
+  <text x="22.75" y="364.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">dedicated game &amp; app server clusters.</text>
+  <circle cx="26.75" cy="386.75" r="4" fill="#a8c7fa"/>
+  <text x="36.75" y="390.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8496">Infra</text>
+
+  <rect x="428.25" y="280.75" width="411" height="126" rx="20" fill="#1b1f27" stroke="#2d333f" stroke-width="1.2"/>
+  <text x="450.25" y="315.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6e8ee">RetailSync</text>
+  <g><rect x="693.25" y="298.75" width="121" height="23" rx="11.5" fill="#1d2f4d" stroke="#2d333f" stroke-width="0.6" stroke-opacity="0.5"/><text x="753.75" y="314.25" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7fcfff" text-anchor="middle">Full-Stack · POS</text></g>
+  <text x="450.25" y="346.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">Multi-platform retail POS connecting</text>
+  <text x="450.25" y="364.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#a7b0c0">web registers, scanners &amp; analytics.</text>
+  <circle cx="454.25" cy="386.75" r="4" fill="#3178c6"/>
+  <text x="464.25" y="390.75" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8496">TypeScript</text>
+
+</svg>
