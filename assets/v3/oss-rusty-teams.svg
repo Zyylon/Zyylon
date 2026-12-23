@@ -8,6 +8,6 @@
   <circle cx="172" cy="120" r="4.2" fill="#dea584"/>
   <text x="182" y="124" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#a6b0c2">Rust</text>
   <g><rect x="302" y="108" width="88" height="24" rx="12.0" fill="#212630" stroke="#e6e9f0" stroke-width="0.7" stroke-opacity="0.28"/><text x="346.0" y="123.675" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#e6e9f0" text-anchor="middle">View Repo ↗</text></g>
-  <text x="390" y="47" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#a8c7fa" text-anchor="end">10</text>
+  <text x="390" y="47" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#a8c7fa" text-anchor="end">11</text>
   <text x="390" y="63" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#768096" text-anchor="end">merged PRs</text>
 </svg>
